@@ -1,0 +1,110 @@
+<!DOCTYPE html><html>
+<head>
+  <title>Home | Panchayat College Bargarh</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    header { background: #2e6da4; color: white; padding: 20px; text-align: center; }
+    nav a { margin: 10px; color: white; text-decoration: none; font-weight: bold; }
+    .content { padding: 30px; text-align: center; }
+    img { width: 80%; border-radius: 10px; }
+    footer { background: #ddd; padding: 15px; text-align: center; margin-top: 30px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Panchayat College Bargarh</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="search.html">Search</a>
+      <a href="info.html">Information</a>
+    </nav>
+  </header>
+  <div class="content">
+    <h2>Welcome to Our College</h2>
+    <p>Empowering minds in Western Odisha since 1960.</p>
+   
+  </div>
+  <footer>
+    <p>Contact us at: <a href="tel:6646233192">6646233192</a></p>
+    <p>&copy; 2025 Panchayat College Bargarh</p>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html><html>
+<head>
+  <title>Search | Panchayat College</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    header { background: #2e6da4; color: white; padding: 20px; text-align: center; }
+    nav a { margin: 10px; color: white; text-decoration: none; font-weight: bold; }
+    .content { padding: 30px; text-align: center; }
+    input { padding: 10px; width: 60%; margin-top: 20px; }
+    #results { margin-top: 20px; color: #555; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Search Panchayat College</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="search.html">Search</a>
+      <a href="info.html">Information</a>
+    </nav>
+  </header>
+  <div class="content">
+    <p>Type to search for courses, facilities, or departments:</p>
+    <input type="text" id="searchBox" placeholder="Search here..." oninput="searchContent()">
+    <div id="results"></div>
+  </div>  <script>
+    const data = ["Science Department", "Arts Department", "Library", "Hostel", "Commerce Department", "Computer Lab"];
+    function searchContent() {
+      const input = document.getElementById('searchBox').value.toLowerCase();
+      const results = data.filter(item => item.toLowerCase().includes(input));
+      document.getElementById('results').innerHTML = results.length ? '<ul>' + results.map(r => `<li>${r}</li>`).join('') + '</ul>' : '<p>No results found</p>';
+    }
+  </script></body>
+</html>
+
+<!DOCTYPE html><html>
+<head>
+  <title>About | Panchayat College Bargarh</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    header { background: #2e6da4; color: white; padding: 20px; text-align: center; }
+    nav a { margin: 10px; color: white; text-decoration: none; font-weight: bold; }
+    .content { padding: 30px; max-width: 800px; margin: auto; background: white; border-radius: 10px; }
+    form { margin-top: 30px; text-align: left; }
+    input, textarea { width: 100%; padding: 10px; margin: 10px 0; border-radius: 5px; border: 1px solid #ccc; }
+    button { padding: 10px 20px; background: #2e6da4; color: white; border: none; border-radius: 5px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>About the College</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="search.html">Search</a>
+      <a href="info.html">Information</a>
+    </nav>
+  </header>
+  <div class="content">
+    <p><strong>Panchayat College, Bargarh</strong> was established in 1960 with the goal of offering quality higher education in Odisha. It provides undergraduate and postgraduate programs in Arts, Science, and Commerce streams. The college emphasizes academic excellence, personality development, and community service.</p>
+    <p>The campus is equipped with a library, laboratories, hostel, and cultural activities that support holistic student development.</p>
+    <p>Located in the heart of Bargarh, the college has become a symbol of trust and growth for the local community.</p><h2>Contact Us</h2>
+<form>
+  <label>Your Name</label>
+  <input type="text" placeholder="Enter your name" required>
+
+  <label>Email</label>
+  <input type="email" placeholder="Enter your email" required>
+
+  <label>Message</label>
+  <textarea rows="5" placeholder="Type your message here..."></textarea>
+
+  <button type="submit">Send Message</button>
+</form>
+
+  </div>
+</body>
+</html>
