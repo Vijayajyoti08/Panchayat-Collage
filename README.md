@@ -1,2 +1,2 @@
-# Panchayat-Collage
-Information about PCB Collage
+# Panchayat-College
+Information about PCB College
